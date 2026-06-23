@@ -1,0 +1,34 @@
+# G-Code Files
+*.gcode
+*.gco
+*.g
+*.bgcode
+*.ufp
+
+# Slicer Backup & Project Files
+*.3mf
+*.amf
+*.stl
+*.obj
+*.step
+*.stp
+*.f3d
+
+# Temporary & Log Files
+*.tmp
+*.log
+*.backup
+*.bak
+~*.*
+
+# System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+._*
+
+# IDE & Editor Folders
+.vscode/
+.idea/
+*.swp
+*.swo
